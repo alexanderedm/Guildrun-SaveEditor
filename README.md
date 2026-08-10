@@ -144,3 +144,14 @@ cp Profile.bak Profile
 ## 授權
 
 MIT
+
+---
+
+## 🌐 Guildrun MOD 生態系
+
+| 倉庫 | 用途 |
+|---|---|
+| [Guildrun-MOD-Core](https://github.com/alexanderedm/Guildrun-MOD-Core) | 模組核心 |
+| [Guildrun-MOD-TraditionalChinese](https://github.com/alexanderedm/Guildrun-MOD-TraditionalChinese) | 繁中補強 |
+| [Guildrun-MOD-Tools](https://github.com/alexanderedm/Guildrun-MOD-Tools) | 遊戲內控制台 |
+| [Guildrun-SaveEditor](https://github.com/alexanderedm/Guildrun-SaveEditor) ← 本倉庫 | **Python 存檔編輯器** |
