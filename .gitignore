@@ -1,0 +1,11 @@
+# 開發環境
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.bak
+
+# 系統
+.DS_Store
+Thumbs.db
